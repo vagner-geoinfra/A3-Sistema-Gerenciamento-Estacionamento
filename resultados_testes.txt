@@ -1,0 +1,21 @@
+test_01_inicializacao (test_estacionamento.TesteEstacionamento.test_01_inicializacao) ... ok
+test_02_entrada_valida (test_estacionamento.TesteEstacionamento.test_02_entrada_valida) ... ok
+test_03_placa_duplicada (test_estacionamento.TesteEstacionamento.test_03_placa_duplicada) ... ok
+test_04_vaga_ocupada (test_estacionamento.TesteEstacionamento.test_04_vaga_ocupada) ... ok
+test_05_saida_valida (test_estacionamento.TesteEstacionamento.test_05_saida_valida) ... ok
+test_06_saida_inexistente (test_estacionamento.TesteEstacionamento.test_06_saida_inexistente) ... ok
+test_07_lotacao (test_estacionamento.TesteEstacionamento.test_07_lotacao) ... ok
+test_08_saida_anterior (test_estacionamento.TesteEstacionamento.test_08_saida_anterior) ... ok
+test_09_consulta_consistente (test_estacionamento.TesteEstacionamento.test_09_consulta_consistente) ... ok
+test_10_capacidade_invalida (test_estacionamento.TesteEstacionamento.test_10_capacidade_invalida) ... ok
+test_11_vaga_inexistente (test_estacionamento.TesteEstacionamento.test_11_vaga_inexistente) ... ok
+test_12_placa_vazia (test_estacionamento.TesteEstacionamento.test_12_placa_vazia) ... ok
+test_13_modelo_vazio (test_estacionamento.TesteEstacionamento.test_13_modelo_vazio) ... ok
+test_14_data_invalida (test_estacionamento.TesteEstacionamento.test_14_data_invalida) ... ok
+test_15_normalizacao_placa (test_estacionamento.TesteEstacionamento.test_15_normalizacao_placa) ... ok
+test_16_saida_igual_entrada (test_estacionamento.TesteEstacionamento.test_16_saida_igual_entrada) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
